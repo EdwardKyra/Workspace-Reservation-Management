@@ -8,7 +8,7 @@
         <applies_target_record>false</applies_target_record>
         <applies_to>item</applies_to>
         <cat_item display_value="Workspace Reservation Request">7f96d5e283a73e50d08e53a6feaad315</cat_item>
-        <cat_variable/>
+        <cat_variable>IO:2692116483fb3e90d08e53a6feaad355</cat_variable>
         <condition/>
         <description/>
         <field/>
@@ -19,12 +19,18 @@
         <order/>
         <published_ref/>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
-   if (isLoading || newValue == '') {
-      return;
-   }
+    if (isLoading || newValue == '') {
+        return;
+    }
 
-   //Type appropriate comment here, and begin script below
-   
+    var startDate = g_form.getValue('start_date_time');
+    
+    if (startDate != '' && newValue < startDate) {
+        // This creates a pop-up window
+        alert('End date/time should not be before the Start date/time');
+        
+        g_form.clearValue('end_date_time');
+    }
 }]]></script>
         <sys_class_name>catalog_script_client</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -32,7 +38,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>116115a083fb3e90d08e53a6feaad30a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Validate End Date</sys_name>
         <sys_overrides/>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
@@ -40,7 +46,7 @@
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
         <sys_update_name>catalog_script_client_116115a083fb3e90d08e53a6feaad30a</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-19 22:12:59</sys_updated_on>
+        <sys_updated_on>2026-03-19 22:23:13</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>
