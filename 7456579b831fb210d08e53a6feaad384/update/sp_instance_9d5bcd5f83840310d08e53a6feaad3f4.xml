@@ -33,27 +33,22 @@
         <short_description/>
         <size>md</size>
         <sp_column display_value="1">a8fb4b6e83cc8310d08e53a6feaad355</sp_column>
-        <sp_widget display_value="HTML">8679ef89cb21120000f8d856634c9c4f</sp_widget>
+        <sp_widget display_value="WRM Reserve Space Tile">226a011f83840310d08e53a6feaad392</sp_widget>
         <sys_class_name>sp_instance</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-04-07 22:39:27</sys_created_on>
-        <sys_id>f18ec3e28300c310d08e53a6feaad30c</sys_id>
-        <sys_mod_count>6</sys_mod_count>
-        <sys_name>Reserve a Space</sys_name>
+        <sys_created_on>2026-04-09 21:01:41</sys_created_on>
+        <sys_id>9d5bcd5f83840310d08e53a6feaad3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
-        <sys_update_name>sp_instance_f18ec3e28300c310d08e53a6feaad30c</sys_update_name>
+        <sys_update_name>sp_instance_9d5bcd5f83840310d08e53a6feaad3f4</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-07 23:15:52</sys_updated_on>
-        <title>Reserve a Space</title>
+        <sys_updated_on>2026-04-09 21:01:41</sys_updated_on>
+        <title/>
         <url/>
-        <widget_parameters><![CDATA[{
-	"html": {
-		"value": "<div style=\"text-align: center; cursor: pointer; padding: 20px;\"><img style=\"width: 70%; height: auto; border-radius: 6px; box-shadow: 0px 4px 6px rgba(0,0,0,0.1); display: block; margin: 0 auto;\" src=\"x_1840724_wrm.workspace_link_logo.jpg\">\r\n<h4 style=\"margin-top: 15px; color: #005da9; font-weight: bold;\">Reserve a Space</h4>\r\n</div>",
-		"displayValue": "<div style=\"text-align: center; cursor: pointer; padding: 20px;\"><img style=\"width: 70%; height: auto; border-radius: 6px; box-shadow: 0px 4px 6px rgba(0,0,0,0.1); display: block; margin: 0 auto;\" src=\"x_1840724_wrm.workspace_link_logo.jpg\">\n<h4 style=\"margin-top: 15px; color: #005da9; font-weight: bold;\">Reserve a Space</h4>\n</div>"
-	}
-}]]></widget_parameters>
+        <widget_parameters/>
     </sp_instance>
-    <sys_translated_text action="delete_multiple" query="documentkey=f18ec3e28300c310d08e53a6feaad30c"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=9d5bcd5f83840310d08e53a6feaad3f4"/>
 </record_update>

@@ -32,28 +32,23 @@
         <roles/>
         <short_description/>
         <size>md</size>
-        <sp_column display_value="2">64fb4b6e83cc8310d08e53a6feaad359</sp_column>
-        <sp_widget display_value="HTML">8679ef89cb21120000f8d856634c9c4f</sp_widget>
+        <sp_column display_value="1">314955db83080310d08e53a6feaad320</sp_column>
+        <sp_widget display_value="WRM Available workspaces">2c08d91b83080310d08e53a6feaad307</sp_widget>
         <sys_class_name>sp_instance</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-04-07 22:58:37</sys_created_on>
-        <sys_id>66e2572e8300c310d08e53a6feaad324</sys_id>
-        <sys_mod_count>4</sys_mod_count>
-        <sys_name>My Reservations</sys_name>
+        <sys_created_on>2026-04-09 22:02:43</sys_created_on>
+        <sys_id>174995db83080310d08e53a6feaad310</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
-        <sys_update_name>sp_instance_66e2572e8300c310d08e53a6feaad324</sys_update_name>
+        <sys_update_name>sp_instance_174995db83080310d08e53a6feaad310</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-07 23:16:13</sys_updated_on>
-        <title>My Reservations</title>
+        <sys_updated_on>2026-04-09 22:02:43</sys_updated_on>
+        <title/>
         <url/>
-        <widget_parameters><![CDATA[{
-	"html": {
-		"value": "<div style=\"text-align: center; cursor: pointer; padding: 20px;\"><img style=\"width: 70%; height: auto; border-radius: 6px; box-shadow: 0px 4px 6px rgba(0,0,0,0.1); display: block; margin: 0 auto;\" src=\"x_1840724_wrm.computer.jpg\">\r\n<h4 style=\"margin-top: 15px; color: #005da9; font-weight: bold;\">My Reservations</h4>\r\n</div>",
-		"displayValue": "<div style=\"text-align: center; cursor: pointer; padding: 20px;\"><img style=\"width: 70%; height: auto; border-radius: 6px; box-shadow: 0px 4px 6px rgba(0,0,0,0.1); display: block; margin: 0 auto;\" src=\"x_1840724_wrm.computer.jpg\">\n<h4 style=\"margin-top: 15px; color: #005da9; font-weight: bold;\">My Reservations</h4>\n</div>"
-	}
-}]]></widget_parameters>
+        <widget_parameters/>
     </sp_instance>
-    <sys_translated_text action="delete_multiple" query="documentkey=66e2572e8300c310d08e53a6feaad324"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=174995db83080310d08e53a6feaad310"/>
 </record_update>

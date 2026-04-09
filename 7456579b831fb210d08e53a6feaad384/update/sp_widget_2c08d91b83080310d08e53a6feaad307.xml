@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function() {
+    /* widget controller */
+    var c = this;
+    
+    // You don't need anything else in here for the list to display!
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.gallery-grid {&#13;
+  display: grid;&#13;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));&#13;
+  gap: 20px;&#13;
+  padding: 10px;&#13;
+}&#13;
+&#13;
+.workspace-card {&#13;
+  background: #fff;&#13;
+  border-radius: 12px;&#13;
+  overflow: hidden;&#13;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);&#13;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;&#13;
+  border: 1px solid #eee;&#13;
+}&#13;
+&#13;
+.workspace-card:hover {&#13;
+  transform: translateY(-5px);&#13;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);&#13;
+}&#13;
+&#13;
+.card-image {&#13;
+  height: 180px;&#13;
+  background-size: cover;&#13;
+  background-position: center;&#13;
+  position: relative;&#13;
+}&#13;
+&#13;
+.status-badge {&#13;
+  position: absolute;&#13;
+  top: 10px;&#13;
+  right: 10px;&#13;
+  background: #28a745; /* Success Green */&#13;
+  color: white;&#13;
+  padding: 4px 12px;&#13;
+  border-radius: 20px;&#13;
+  font-size: 0.8em;&#13;
+  font-weight: bold;&#13;
+  text-transform: uppercase;&#13;
+}&#13;
+&#13;
+.card-content {&#13;
+  padding: 15px;&#13;
+}&#13;
+&#13;
+.workspace-name {&#13;
+  margin: 0 0 10px 0;&#13;
+  color: #333;&#13;
+  font-weight: 600;&#13;
+}&#13;
+&#13;
+.workspace-details p {&#13;
+  margin: 4px 0;&#13;
+  color: #666;&#13;
+  font-size: 0.9em;&#13;
+}&#13;
+&#13;
+.btn-primary {&#13;
+  background-color: #278efc;&#13;
+  border: none;&#13;
+  border-radius: 6px;&#13;
+  margin-top: 10px;&#13;
+  font-weight: 600;&#13;
+}&#13;
+&#13;
+.empty-state {&#13;
+  text-align: center;&#13;
+  padding: 50px;&#13;
+  color: #999;&#13;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>wrm_available_workspaces</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>WRM Available workspaces</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    var workspaces = [];
+    var gr = new GlideRecord('x_1840724_wrm_workspace_options');
+    gr.addQuery('status', 'available'); 
+    gr.orderBy('workspace_name');
+    gr.query();
+
+    while (gr.next()) {
+        workspaces.push({
+            sys_id: gr.getUniqueValue(),
+            name: gr.getValue('workspace_name'),
+            type: gr.getDisplayValue('workspace_type'),
+            location: gr.getDisplayValue('location'),
+            status: gr.getDisplayValue('status'),
+            ax_occupancy: gr.getValue('max_occupancy'),
+            // Using getDisplayValue ensures we get the image path
+            image: gr.getDisplayValue('image') || 'default_workspace.jpg' 
+        });
+    }
+    data.workspaces = workspaces;
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-09 22:01:12</sys_created_on>
+        <sys_id>2c08d91b83080310d08e53a6feaad307</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>WRM Available workspaces</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
+        <sys_update_name>sp_widget_2c08d91b83080310d08e53a6feaad307</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-09 22:12:56</sys_updated_on>
+        <template><![CDATA[<div class="workspace-gallery">
+  <div class="section-header" style="margin-bottom: 20px;">
+    <h2 style="color: #333; font-weight: bold;">Reserve Your Workspace</h2>
+    <p style="color: #666;">Browse our available desks and find the perfect spot to get work done.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <div ng-repeat="item in data.workspaces" class="workspace-card">
+      
+      <div class="card-image" style="background-image: url('{{item.image}}');">
+        <span class="status-badge">{{item.status}}</span>
+      </div>
+
+      <div class="card-content">
+        <h4 class="workspace-name">{{item.name}}</h4>
+        <div class="workspace-details">
+          <p><i class="fa fa-map-marker"></i> {{item.location}}</p>
+          <p><i class="fa fa-users"></i> Max Occupancy: {{item.ax_occupancy}}</p>
+        </div>
+        
+        <a ng-href="?id=sc_cat_item&sys_id=7f96d5e283a73e50d08e53a6feaad315&sysparm_workspace={{item.sys_id}}" 
+           class="btn btn-primary btn-block">
+          Reserve Spot
+        </a>
+      </div>
+      
+    </div>
+  </div>
+
+  <div ng-if="data.workspaces.length === 0" class="empty-state">
+    <i class="fa fa-calendar-times-o fa-3x"></i>
+    <p>No workspaces currently available.</p>
+  </div>
+</div>]]></template>
+    </sp_widget>
+</record_update>
