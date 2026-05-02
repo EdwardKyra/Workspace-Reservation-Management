@@ -41,13 +41,13 @@
         <lookup_value/>
         <macro/>
         <macroponent/>
-        <mandatory>true</mandatory>
+        <mandatory>false</mandatory>
         <map_to_field>false</map_to_field>
         <mask_use_confirmation>false</mask_use_confirmation>
         <mask_use_encryption>false</mask_use_encryption>
         <name>purpose_of_visit</name>
         <not_available_conversation>false</not_available_conversation>
-        <order>1200</order>
+        <order/>
         <post_insert_script/>
         <price_if_checked>0</price_if_checked>
         <pricing_implications>false</pricing_implications>
@@ -82,14 +82,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-03-13 18:33:00</sys_created_on>
         <sys_id>6a36a1a6832b3e50d08e53a6feaad381</sys_id>
-        <sys_mod_count>4</sys_mod_count>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Purpose of visit</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
         <sys_update_name>item_option_new_6a36a1a6832b3e50d08e53a6feaad381</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-29 00:31:41</sys_updated_on>
+        <sys_updated_on>2026-03-13 18:33:00</sys_updated_on>
         <table/>
         <tooltip/>
         <topic_block/>
