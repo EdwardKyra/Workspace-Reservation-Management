@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list action="DELETE" parent="" relationship="" sys_domain="global" table="u_imp_tmpl_rm_story" version="2" view="">
+        <sys_ui_list action="DELETE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>u_imp_tmpl_rm_story</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by/>
+            <sys_created_on/>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path/>
+            <sys_id>2be29a4383d33210d08e53a6feaad32b</sys_id>
+            <sys_mod_count/>
+            <sys_name>u_imp_tmpl_rm_story</sys_name>
+            <sys_package display_value="Nexus Onboarding" source="x_1840724_nexus_0">0be3dc0c83033210d08e53a6feaad327</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Nexus Onboarding">0be3dc0c83033210d08e53a6feaad327</sys_scope>
+            <sys_update_name/>
+            <sys_updated_by/>
+            <sys_updated_on>2026-03-18 00:29:52</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nexus Onboarding">0be3dc0c83033210d08e53a6feaad327</application>
+        <file_path/>
+        <instance_id>463009ce3b30ea50986d048aa4e45a96</instance_id>
+        <instance_name>dev324437</instance_name>
+        <name>sys_ui_list_u_imp_tmpl_rm_story_null</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_list parent="" relationship="" sys_domain="global" table="u_imp_tmpl_rm_story" version="2" view=""><sys_ui_list action="DELETE"><average_value>false</average_value><element/><max_value>false</max_value><min_value>false</min_value><name>u_imp_tmpl_rm_story</name><parent/><position/><relationship/><sum>false</sum><sys_class_name>sys_ui_list</sys_class_name><sys_created_by/><sys_created_on/><sys_domain>global</sys_domain><sys_domain_path/><sys_id>2be29a4383d33210d08e53a6feaad32b</sys_id><sys_mod_count/><sys_name>u_imp_tmpl_rm_story</sys_name><sys_package display_value="Nexus Onboarding" source="x_1840724_nexus_0">0be3dc0c83033210d08e53a6feaad327</sys_package><sys_policy/><sys_scope display_value="Nexus Onboarding">0be3dc0c83033210d08e53a6feaad327</sys_scope><sys_update_name/><sys_updated_by/><sys_updated_on>2026-03-18 00:29:52</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_list></sys_ui_list></record_update>]]></payload>
+        <payload_hash>-1959870531</payload_hash>
+        <record_name>Imp Tmpl Rm Story</record_name>
+        <reverted_from/>
+        <source>f5dc4b3f832bf690d08e53a6feaad3be</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 00:29:52</sys_created_on>
+        <sys_id>726ed73383ebf690d08e53a6feaad3a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cfe5953cb0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 00:29:52</sys_updated_on>
+        <type>List Layout</type>
+        <update_guid>7e6ed733d8ebf690706d4f55ce7e667f</update_guid>
+        <update_guid_history>7e6ed733d8ebf690706d4f55ce7e667f:-1959870531,f26ed73386ebf69033219f03093da973:1805783038</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-18 15:06:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_list">sys_ui_list</sys_db_object>
+        <sys_id>32423d264bbb43c2ace2ae8ad8f99ae4</sys_id>
+        <sys_metadata>7a6ed73383ebf690d08e53a6feaad3a7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_imp_tmpl_rm_story</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
+        <sys_parent display_value="Imp Tmpl Rm Story">93e25a4383d33210d08e53a6feaad3b3</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
+        <sys_scope_delete display_value="">68dd592a7e4c4f52a8eedc63fcab1dd9</sys_scope_delete>
+        <sys_update_name>sys_ui_list_u_imp_tmpl_rm_story_null</sys_update_name>
+        <sys_update_version display_value="sys_ui_list_u_imp_tmpl_rm_story_null">726ed73383ebf690d08e53a6feaad3a6</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 15:06:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -30,7 +30,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>98c19e7d83b7f6d0d08e53a6feaad396</sys_id>
-        <sys_mod_count>28</sys_mod_count>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Send Discord Approval Notification</sys_name>
         <sys_overrides/>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
@@ -38,7 +38,7 @@
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_98c19e7d83b7f6d0d08e53a6feaad396</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-27 00:23:45</sys_updated_on>
+        <sys_updated_on>2026-05-02 22:02:28</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -157,18 +157,6 @@
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=1764daf183f7f6d0d08e53a6feaad393"/>
     <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>application</field>
-        <id>1764daf183f7f6d0d08e53a6feaad393</id>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-03-24 00:14:27</sys_created_on>
-        <sys_id>1364daf183f7f6d0d08e53a6feaad3e1</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-24 00:14:27</sys_updated_on>
-        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
-        <value/>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>reserved_for</field>
         <id>1764daf183f7f6d0d08e53a6feaad393</id>
         <sys_created_by>admin</sys_created_by>
@@ -179,18 +167,6 @@
         <sys_updated_on>2026-03-26 23:35:23</sys_updated_on>
         <table>var__m_sys_hub_step_ext_input_1764daf183f7f6d0d08e53a6feaad393</table>
         <value>{{action.reserved_for}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>script</field>
-        <id>1764daf183f7f6d0d08e53a6feaad393</id>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-03-24 00:14:27</sys_created_on>
-        <sys_id>5364daf183f7f6d0d08e53a6feaad3e2</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-24 00:14:27</sys_updated_on>
-        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
-        <value/>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>start_time</field>
@@ -959,7 +935,7 @@
         <sys_created_on>2026-03-24 00:22:46</sys_created_on>
         <sys_id>8956def583f7f6d0d08e53a6feaad3ba</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Workspace</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -982,7 +958,7 @@
         <sys_created_on>2026-03-24 00:21:16</sys_created_on>
         <sys_id>d3f592f583f7f6d0d08e53a6feaad3ef</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Reserved For</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -1005,7 +981,7 @@
         <sys_created_on>2026-03-24 00:21:16</sys_created_on>
         <sys_id>d3f592f583f7f6d0d08e53a6feaad3f5</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Start Date Time</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -1029,7 +1005,7 @@
         <sys_created_on>2026-03-24 00:14:27</sys_created_on>
         <sys_id>6f641ef183f7f6d0d08e53a6feaad305</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Don't Treat as Error</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -1052,7 +1028,7 @@
         <sys_created_on>2026-03-24 00:14:27</sys_created_on>
         <sys_id>db64daf183f7f6d0d08e53a6feaad3ef</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Action Status</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -1233,18 +1209,6 @@
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=8bb69e3983f7f6d0d08e53a6feaad38f"/>
     <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>application</field>
-        <id>8bb69e3983f7f6d0d08e53a6feaad38f</id>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-03-24 00:24:32</sys_created_on>
-        <sys_id>cbb69e3983f7f6d0d08e53a6feaad3bc</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-24 00:24:32</sys_updated_on>
-        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
-        <value/>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>reserved_for</field>
         <id>8bb69e3983f7f6d0d08e53a6feaad38f</id>
         <sys_created_by>admin</sys_created_by>
@@ -1255,18 +1219,6 @@
         <sys_updated_on>2026-03-26 23:38:00</sys_updated_on>
         <table>var__m_sys_hub_step_ext_input_8bb69e3983f7f6d0d08e53a6feaad38f</table>
         <value>{{action.reserved_for}}</value>
-    </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>script</field>
-        <id>8bb69e3983f7f6d0d08e53a6feaad38f</id>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-03-24 00:24:32</sys_created_on>
-        <sys_id>03b69e3983f7f6d0d08e53a6feaad3bd</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-24 00:24:32</sys_updated_on>
-        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
-        <value/>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>start_time</field>
@@ -2023,7 +1975,7 @@
         <sys_created_on>2026-03-24 00:24:32</sys_created_on>
         <sys_id>8bb69e3983f7f6d0d08e53a6feaad37a</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Reserved For</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -2046,7 +1998,7 @@
         <sys_created_on>2026-03-24 00:24:32</sys_created_on>
         <sys_id>8bb69e3983f7f6d0d08e53a6feaad380</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Start Date Time</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -2069,7 +2021,7 @@
         <sys_created_on>2026-03-24 00:24:32</sys_created_on>
         <sys_id>cfb69e3983f7f6d0d08e53a6feaad387</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Workspace</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -2093,7 +2045,7 @@
         <sys_created_on>2026-03-24 00:24:32</sys_created_on>
         <sys_id>5fb69e3983f7f6d0d08e53a6feaad3c9</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Action Status</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
@@ -2116,7 +2068,7 @@
         <sys_created_on>2026-03-24 00:24:32</sys_created_on>
         <sys_id>93b69e3983f7f6d0d08e53a6feaad3df</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Don't Treat as Error</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="DELETE">
+        <access>public</access>
+        <actions_access>false</actions_access>
+        <alter_access>false</alter_access>
+        <caller_access/>
+        <client_scripts_access>false</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>true</create_access>
+        <create_access_controls>true</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_df_table>false</is_df_table>
+        <is_extendable>false</is_extendable>
+        <label>Workspace Maintenance</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_1840724_wrm_workspace_maintenance</name>
+        <number_ref display_value="WOR">269e0c048367f610d08e53a6feaad3dd</number_ref>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class/>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 17:44:40</sys_created_on>
+        <sys_id>958e48048367f610d08e53a6feaad377</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Workspace Maintenance</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
+        <sys_update_name>sys_db_object_958e48048367f610d08e53a6feaad377</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-12 23:59:28</sys_updated_on>
+        <update_access>true</update_access>
+        <user_role display_value="x_1840724_wrm.workspace_maintenance_user" name="x_1840724_wrm.workspace_maintenance_user">5fbd80808367f610d08e53a6feaad310</user_role>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</application>
+        <file_path/>
+        <instance_id>463009ce3b30ea50986d048aa4e45a96</instance_id>
+        <instance_name>dev324437</instance_name>
+        <name>sys_db_object_958e48048367f610d08e53a6feaad377</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access>public</access><actions_access>false</actions_access><alter_access>false</alter_access><caller_access/><client_scripts_access>false</client_scripts_access><configuration_access>false</configuration_access><create_access>true</create_access><create_access_controls>true</create_access_controls><delete_access>false</delete_access><filter_extension/><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>Workspace Maintenance</label><live_feed_enabled>false</live_feed_enabled><name>x_1840724_wrm_workspace_maintenance</name><number_ref display_value="WOR">269e0c048367f610d08e53a6feaad3dd</number_ref><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class/><sys_class_name>sys_db_object</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-05 17:44:40</sys_created_on><sys_id>958e48048367f610d08e53a6feaad377</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Workspace Maintenance</sys_name><sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package><sys_policy/><sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope><sys_update_name>sys_db_object_958e48048367f610d08e53a6feaad377</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-12 23:59:28</sys_updated_on><update_access>true</update_access><user_role display_value="x_1840724_wrm.workspace_maintenance_user" name="x_1840724_wrm.workspace_maintenance_user">5fbd80808367f610d08e53a6feaad310</user_role><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+        <payload_hash>-847651507</payload_hash>
+        <record_name>Workspace Maintenance</record_name>
+        <reverted_from/>
+        <source>a0b7535f831fb210d08e53a6feaad30b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-12 23:59:28</sys_created_on>
+        <sys_id>fc87edd683e7ba50d08e53a6feaad317</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ce47db2c70000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-12 23:59:28</sys_updated_on>
+        <type>Table</type>
+        <update_guid>bc87edd6c4e7ba50ddb377b590c4b816</update_guid>
+        <update_guid_history>bc87edd6c4e7ba50ddb377b590c4b816:-847651507,a69e0c048167f610e6717ac61794c5e3:-2121809381,269e0c047567f6103ff59f2144e1fcdb:-1131091259</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-02 22:02:05</sys_created_on>
+        <sys_db_object display_value="" name="sys_db_object">sys_db_object</sys_db_object>
+        <sys_id>6076992db94041b5ab7d33ecd5cdd5f1</sys_id>
+        <sys_metadata>958e48048367f610d08e53a6feaad377</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Maintenance</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
+        <sys_scope_delete display_value="">68dd592a7e4c4f52a8eedc63fcab1dd9</sys_scope_delete>
+        <sys_update_name>sys_db_object_958e48048367f610d08e53a6feaad377</sys_update_name>
+        <sys_update_version display_value="sys_db_object_958e48048367f610d08e53a6feaad377">fc87edd683e7ba50d08e53a6feaad317</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-02 22:02:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

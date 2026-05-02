@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0164d44083a7f610d08e53a6feaad37c" extends="task" label="Reservation Tracker" max_length="40" name="x_1840724_wrm_reservation_tracker" type="collection">
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Workspace" max_length="32" name="workspace" reference="x_1840724_wrm_workspace_options" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Reservation status" max_length="40" name="reservation_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending check-in" sequence="0" value="Pending check-in"/>
+                <element inactive_on_update="false" label="Checked-out" sequence="2" value="Checked-out"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="Cancelled"/>
+                <element inactive_on_update="false" label="No-show" sequence="4" value="No-show"/>
+                <element inactive_on_update="false" label="Checked-in" sequence="1" value="Checked-in"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Request number" max_length="32" name="request_number" reference="sc_req_item" type="reference"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Reserved for" max_length="32" name="reserved_for" reference="sys_user" type="reference"/>
+    </element>
+</database>

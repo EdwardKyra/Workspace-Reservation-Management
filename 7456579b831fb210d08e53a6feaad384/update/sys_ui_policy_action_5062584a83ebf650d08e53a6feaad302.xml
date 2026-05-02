@@ -19,7 +19,7 @@
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-03-11 23:15:45</sys_updated_on>
         <table>x_1840724_wrm_reservation_tracker</table>
-        <ui_policy display_value="hide state">51d1540a83ebf650d08e53a6feaad37f</ui_policy>
+        <ui_policy display_value="Make core fields read-only">51d1540a83ebf650d08e53a6feaad37f</ui_policy>
         <value/>
         <value_action>ignore</value_action>
         <visible>ignore</visible>

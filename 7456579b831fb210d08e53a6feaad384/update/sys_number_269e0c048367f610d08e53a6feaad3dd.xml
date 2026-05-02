@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
     <sys_number action="INSERT_OR_UPDATE">
-        <category display_value="" name="x_1840724_wrm_workspace_maintenance">x_1840724_wrm_workspace_maintenance</category>
+        <category display_value="">x_1840724_wrm_workspace_maintenance</category>
         <maximum_digits>7</maximum_digits>
         <number>1000</number>
         <prefix>WOR</prefix>

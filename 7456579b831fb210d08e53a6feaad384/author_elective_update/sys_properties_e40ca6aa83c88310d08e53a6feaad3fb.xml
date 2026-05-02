@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description>If true, portal css would be in rem units</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>glide.service_portal.resize_text.wrm.enable_rem_conversion</name>
+        <read_roles/>
+        <suffix/>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-07 20:08:37</sys_created_on>
+        <sys_id>e40ca6aa83c88310d08e53a6feaad3fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>glide.service_portal.resize_text.wrm.enable_rem_conversion</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
+        <sys_update_name>sys_properties_e40ca6aa83c88310d08e53a6feaad3fb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-07 20:08:37</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=e40ca6aa83c88310d08e53a6feaad3fb"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</application>
+        <file_path/>
+        <instance_id>463009ce3b30ea50986d048aa4e45a96</instance_id>
+        <instance_name>dev324437</instance_name>
+        <name>sys_properties_e40ca6aa83c88310d08e53a6feaad3fb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description>If true, portal css would be in rem units</description><ignore_cache>true</ignore_cache><is_private>false</is_private><name>glide.service_portal.resize_text.wrm.enable_rem_conversion</name><read_roles/><suffix/><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-07 20:08:37</sys_created_on><sys_id>e40ca6aa83c88310d08e53a6feaad3fb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>glide.service_portal.resize_text.wrm.enable_rem_conversion</sys_name><sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package><sys_policy/><sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope><sys_update_name>sys_properties_e40ca6aa83c88310d08e53a6feaad3fb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-07 20:08:37</sys_updated_on><type>boolean</type><value>true</value><write_roles/></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=e40ca6aa83c88310d08e53a6feaad3fb"/></record_update>]]></payload>
+        <payload_hash>-1809701582</payload_hash>
+        <record_name>glide.service_portal.resize_text.wrm.enable_rem_conversion</record_name>
+        <reverted_from/>
+        <source>f5dc4b3f832bf690d08e53a6feaad3be</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-07 20:08:38</sys_created_on>
+        <sys_id>600c6aaa83c88310d08e53a6feaad3ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d698fb3110000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-07 20:08:38</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>ec0c6aaa8ac88310ed481fafc4841eea</update_guid>
+        <update_guid_history>ec0c6aaa8ac88310ed481fafc4841eea:-1809701582</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-07 20:22:32</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>02d79a04eed84f9080a7bcc145aff900</sys_id>
+        <sys_metadata>e40ca6aa83c88310d08e53a6feaad3fb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>glide.service_portal.resize_text.wrm.enable_rem_conversion</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
+        <sys_scope_delete display_value="">68dd592a7e4c4f52a8eedc63fcab1dd9</sys_scope_delete>
+        <sys_update_name>sys_properties_e40ca6aa83c88310d08e53a6feaad3fb</sys_update_name>
+        <sys_update_version display_value="sys_properties_e40ca6aa83c88310d08e53a6feaad3fb">600c6aaa83c88310d08e53a6feaad3ec</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-07 20:22:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
