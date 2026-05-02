@@ -7,7 +7,7 @@
 
 }]]></client_script_v2>
         <comments>Check Out button (Reservation Tracker form) – Only show when: Reservation status is Checked-in, User has wrm_user role. When clicked: Set Reservation status to Checked-out. Ensure the check-out update shows in the activity stream.</comments>
-        <condition>current.reservation_status == 'Checked-in' &amp;&amp; gs.hasRole('x_1840724_wrm.user')</condition>
+        <condition>(current.reservation_status == 'Checked-in' || current.reservation_status == 'checked_in') &amp;&amp; gs.hasRole('x_1840724_wrm.user')</condition>
         <form_action>true</form_action>
         <form_button>true</form_button>
         <form_button_v2>false</form_button_v2>
@@ -30,17 +30,14 @@
         <name>Check Out</name>
         <onclick/>
         <order>100</order>
-        <script><![CDATA[// 1. Update the status to Checked-out
-current.reservation_status = 'Checked-out';
+        <script><![CDATA[// 1. Update the status to the value that represents 'Checked-out'
+// Double check if your value is 'checked_out' or 'Available'
+current.reservation_status = 'checked_out'; 
 
-// 2. Add a message to the Activity Stream
-// This ensures the update is visible and logged with a timestamp
+// 2. Add the activity log
 current.work_notes = "User has successfully checked out.";
 
-// 3. Save the changes to the database
 current.update();
-
-// 4. Refresh the page to show the updated status
 action.setRedirectURL(current);]]></script>
         <show_insert>true</show_insert>
         <show_multiple_update>false</show_multiple_update>
@@ -52,7 +49,7 @@ action.setRedirectURL(current);]]></script>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>7c1ea4528323ba50d08e53a6feaad3f5</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name>Check Out</sys_name>
         <sys_overrides/>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
@@ -60,7 +57,7 @@ action.setRedirectURL(current);]]></script>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
         <sys_update_name>sys_ui_action_7c1ea4528323ba50d08e53a6feaad3f5</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-12 22:41:35</sys_updated_on>
+        <sys_updated_on>2026-04-09 18:57:51</sys_updated_on>
         <table>x_1840724_wrm_reservation_tracker</table>
         <ui11_compatible>true</ui11_compatible>
         <ui16_compatible>false</ui16_compatible>

@@ -30,16 +30,13 @@
         <name>Check In</name>
         <onclick/>
         <order>100</order>
-        <script><![CDATA[// Set the status to Checked-in
-current.reservation_status = 'checked_in';
+        <script><![CDATA[// 1. Move the status forward
+current.reservation_status = 'Checked-in'; // Make sure this matches your Choice Value!
 
-// Optional: Add a work note so it's clear in the Activity Stream who clicked it
-current.work_notes = "User checked in via the 'Check In' button.";
+// 2. Log it for the Activity Stream
+current.work_notes = "User has officially checked into the workspace.";
 
-// Update the record
 current.update();
-
-// Stay on the same record after the page refreshes
 action.setRedirectURL(current);]]></script>
         <show_insert>true</show_insert>
         <show_multiple_update>false</show_multiple_update>
@@ -51,7 +48,7 @@ action.setRedirectURL(current);]]></script>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>34ee941283af7a50d08e53a6feaad355</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name>Check In</sys_name>
         <sys_overrides/>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
@@ -59,7 +56,7 @@ action.setRedirectURL(current);]]></script>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
         <sys_update_name>sys_ui_action_34ee941283af7a50d08e53a6feaad355</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-12 19:45:36</sys_updated_on>
+        <sys_updated_on>2026-04-09 18:43:38</sys_updated_on>
         <table>x_1840724_wrm_reservation_tracker</table>
         <ui11_compatible>true</ui11_compatible>
         <ui16_compatible>false</ui16_compatible>
