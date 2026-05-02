@@ -6,8 +6,8 @@
         <bootstrap_alt>false</bootstrap_alt>
         <class_name/>
         <container_class_name/>
-        <name>Workspace reservation management homepage - Container 5</name>
-        <order>5</order>
+        <name>Workspace reservation management homepage - Container 4</name>
+        <order>4</order>
         <semantic_tag/>
         <sp_page display_value="wrmhp">63664b6283cc8310d08e53a6feaad3d1</sp_page>
         <subheader>false</subheader>
@@ -15,14 +15,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-07 22:21:46</sys_created_on>
         <sys_id>be7a87aa83cc8310d08e53a6feaad34f</sys_id>
-        <sys_mod_count>9</sys_mod_count>
-        <sys_name>Workspace reservation management homepage - Container 5</sys_name>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Workspace reservation management homepage - Container 4</sys_name>
         <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
         <sys_update_name>sp_container_be7a87aa83cc8310d08e53a6feaad34f</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-04-09 22:02:33</sys_updated_on>
+        <sys_updated_on>2026-04-07 23:04:28</sys_updated_on>
         <title/>
         <width>container</width>
     </sp_container>
