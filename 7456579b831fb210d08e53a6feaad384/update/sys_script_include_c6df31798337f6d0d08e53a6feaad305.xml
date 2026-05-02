@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1840724_wrm.discordNotification</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>discordNotification</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var discordNotification = Class.create(); // Lowercase 'd'
+discordNotification.prototype = {
+    initialize: function() {
+        this.webhookURL = 'https://discord.com/api/webhooks/1485770310421708910/l7gHGyYMZZy-ZowZurTiHE6gwstEyfLWq5IArsAMYm_QLoYz_2xqPjds9R-bxyRUjBCX';
+    },
+
+    sendMessage: function(message, emoji) {
+        if (!this.webhookURL || this.webhookURL.indexOf('http') === -1) {
+            gs.error('Discord webhook URL is missing or invalid.');
+            return false;
+        }
+
+        try {
+            var request = new sn_ws.RESTMessageV2();
+            request.setEndpoint(this.webhookURL);
+            request.setHttpMethod('POST');
+            request.setRequestHeader('Content-Type', 'application/json');
+
+            var payload = {
+                content: (emoji ? emoji + ' ' : '') + message
+            };
+
+            request.setRequestBody(JSON.stringify(payload));
+            
+            var response = request.execute();
+            var httpStatus = response.getStatusCode();
+
+            if (httpStatus == 200 || httpStatus == 204) {
+                gs.info('Discord notification sent successfully!');
+                return true;
+            } else {
+                gs.error('Discord failed. Status: ' + httpStatus);
+                return false;
+            }
+        } catch (ex) {
+            gs.error('Error sending Discord notification: ' + ex.message);
+            return false;
+        }
+    },
+
+    type: 'discordNotification' // Lowercase 'd' to match the record name
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 22:53:20</sys_created_on>
+        <sys_id>c6df31798337f6d0d08e53a6feaad305</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>discordNotification</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
+        <sys_update_name>sys_script_include_c6df31798337f6d0d08e53a6feaad305</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-26 23:29:22</sys_updated_on>
+    </sys_script_include>
+</record_update>

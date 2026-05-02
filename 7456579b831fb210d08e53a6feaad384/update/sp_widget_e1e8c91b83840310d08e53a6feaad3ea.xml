@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.reservation-tile {&#13;
+  background: #ffffff;&#13;
+  border: 1px solid #e6e6e6;&#13;
+  border-radius: 10px;&#13;
+  overflow: hidden;&#13;
+  transition: all 0.3s ease;&#13;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);&#13;
+}&#13;
+&#13;
+.reservation-tile:hover {&#13;
+  transform: translateY(-4px);&#13;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);&#13;
+  border-color: #278efc; /* A nice ServiceNow blue */&#13;
+}&#13;
+&#13;
+.image-box img {&#13;
+  width: 100%;&#13;
+  height: 160px;&#13;
+  object-fit: cover;&#13;
+}&#13;
+&#13;
+.text-box {&#13;
+  padding: 15px;&#13;
+  text-align: center;&#13;
+}&#13;
+&#13;
+.tile-link, .tile-link:hover {&#13;
+  text-decoration: none;&#13;
+  color: inherit;&#13;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>wrm_my_reservations_tile</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>WRM My Reservations Tile</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  /* populate the 'data' object */
+  /* e.g., data.table = $sp.getValue('table'); */
+
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-09 20:54:50</sys_created_on>
+        <sys_id>e1e8c91b83840310d08e53a6feaad3ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>WRM My Reservations Tile</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1840724_wrm">7456579b831fb210d08e53a6feaad384</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">7456579b831fb210d08e53a6feaad384</sys_scope>
+        <sys_update_name>sp_widget_e1e8c91b83840310d08e53a6feaad3ea</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-09 20:54:50</sys_updated_on>
+        <template><![CDATA[<div class="wrm-container">
+  <a ng-href="?id=list&table=x_1840724_wrm_reservation_tracker&filter=reserved_for=javascript:gs.getUserID()" class="tile-link">
+    <div class="reservation-tile">
+      <div class="image-box">
+        <img src="x_1840724_wrm.computer.jpg" class="img-responsive" alt="My Reservations">
+      </div>
+      <div class="text-box">
+        <h3>My Reservations</h3>
+        <p>View, check-in, or manage your active workspace bookings.</p>
+      </div>
+    </div>
+  </a>
+</div>]]></template>
+    </sp_widget>
+</record_update>

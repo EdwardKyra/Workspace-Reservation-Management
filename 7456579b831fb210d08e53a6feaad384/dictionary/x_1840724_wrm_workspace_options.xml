@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3b19539f831fb210d08e53a6feaad338" label="Workspace Options" max_length="40" name="x_1840724_wrm_workspace_options" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Workspace type" max_length="40" name="workspace_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Hot desk" sequence="0" value="Hot desk"/>
+                <element inactive_on_update="false" label="Collaboration space" sequence="2" value="Collaboration space"/>
+                <element inactive_on_update="false" label="Meeting room" sequence="3" value="Meeting room"/>
+                <element inactive_on_update="false" label="Focus room" sequence="1" value="Focus room"/>
+            </choice>
+        </element>
+        <element label="Workspace name" max_length="40" name="workspace_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Location" max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element label="Workspace description" max_length="40" name="workspace_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Decommissioned" sequence="3" value="Decommissioned"/>
+                <element inactive_on_update="false" label="Unavailable" sequence="1" value="Unavailable"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="Available"/>
+                <element inactive_on_update="false" label="Under maintenance" sequence="2" value="Under maintenance"/>
+            </choice>
+        </element>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Max occupancy" max_length="255" name="max_occupancy" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,pdf_cell_type=image" label="Image" max_length="255" name="image" type="user_image"/>
+        <index name="index">
+            <element name="location"/>
+        </index>
+    </element>
+</database>
